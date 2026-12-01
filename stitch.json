@@ -1,11 +1,14 @@
 {
-  "projectId": "4832488622931116638",
-  "projectName": "DuriOS - Mekong Emerald Terminal",
-  "activeTheme": "Mekong Emerald Terminal",
-  "designSystem": "assets/b8277f9f4ed545e78bf435b2edea4df2",
+  "projectId": "2484036785543769407",
+  "projectName": "DURIOS 2027 — MARKETING & GROWTH OS (+ DS06 FIELD INTELLIGENCE OS)",
+  "activeTheme": "DURIOS_ADAPTIVE_ENTERPRISE_ZEN_V1.0",
+  "designSystem": "assets/142879cff2994795bc0cfc4658f61aae",
   "projects": {
-    "emerald": "4832488622931116638",
-    "fieldProven": "51298203293328037",
-    "foundry": "6552666709104526615"
+    "activeWorkspace": "2484036785543769407",
+    "exporterAndPhcReference": "12950757259772741922",
+    "founderOsReference": "6865437307892391182"
+  },
+  "deprecatedLegacyProjects": {
+    "emerald": "4832488622931116638"
   }
 }

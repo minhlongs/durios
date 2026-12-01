@@ -1,0 +1,72 @@
+{
+  "project": "DURIOS",
+  "design_dna_version": "2.0.0",
+  "routes": [
+    {
+      "route": "/exporter/dashboard",
+      "archetype_id": "E01",
+      "stitch_project_id": "12950757259772741922",
+      "stitch_screen_id": "6d7074562c634baeb9ff577197084d60",
+      "theme": "LIGHT",
+      "viewport": "DESKTOP_2560x2048",
+      "approval_status": "APPROVED_REFERENCE",
+      "card_count": 4,
+      "typography_roles": {
+        "kpi_values": "Be Vietnam Pro (bold, tabular-nums)",
+        "codes_and_ids": "JetBrains Mono"
+      },
+      "backend_contract_references": ["STATIC_SHOWCASE_SYNTHETIC"]
+    },
+    {
+      "route": "/exporter/suppliers",
+      "archetype_id": "E02",
+      "stitch_project_id": "12950757259772741922",
+      "stitch_screen_id": "b07e3ba1af8a4f78880db2cab5d20040",
+      "theme": "LIGHT",
+      "viewport": "DESKTOP_2560x2253",
+      "approval_status": "APPROVED_REFERENCE",
+      "card_count": 4,
+      "typography_roles": {
+        "kpi_values": "Be Vietnam Pro (bold, tabular-nums)",
+        "codes_and_ids": "JetBrains Mono"
+      },
+      "backend_contract_references": ["STATIC_SHOWCASE_SYNTHETIC"]
+    },
+    {
+      "route": "/phc/submit",
+      "archetype_id": "P03",
+      "stitch_project_id": "12950757259772741922",
+      "stitch_screen_id": "b9fd60512b45453684c6a85a915e80f2",
+      "theme": "LIGHT",
+      "viewport": "MOBILE_390",
+      "approval_status": "APPROVED_REFERENCE",
+      "card_count": 1,
+      "typography_roles": {
+        "headings_and_forms": "Be Vietnam Pro",
+        "codes_and_ids": "JetBrains Mono"
+      },
+      "backend_contract_references": ["STATIC_SHOWCASE_SYNTHETIC"]
+    },
+    {
+      "route": "/field-rd/command-center",
+      "archetype_id": "R01",
+      "stitch_project_id": "2484036785543769407",
+      "stitch_screen_id": "bfd50847d820426c833be0229e80ee39",
+      "theme": "LIGHT",
+      "viewport": "DESKTOP_2560",
+      "approval_status": "PENDING_FOUNDER_VISUAL_APPROVAL",
+      "card_count": 4,
+      "typography_roles": {
+        "kpi_values": "Be Vietnam Pro (bold, tabular-nums)",
+        "codes_and_ids": "JetBrains Mono"
+      },
+      "backend_contract_references": [
+        "D1:authorized_users",
+        "D1:field_interviews",
+        "D1:daily_budget_logs",
+        "GET /api/scorecard?phase=",
+        "GET /api/agent-feed?phase="
+      ]
+    }
+  ]
+}

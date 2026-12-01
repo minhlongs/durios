@@ -40,3 +40,7 @@ Use the following commands from the repository root (matched to `package.json`):
 ## Security & Configuration Notes
 
 This codebase is a local prototype and single-site pilot workspace. Keep the server bound to `127.0.0.1` (`localhost`) and never expose the application server directly to public networks without approved reverse-proxy TLS termination. Never commit real customer documents, credentials, or production secrets.
+
+## Design Authority Inheritance (Zen Design OS v2)
+
+For any UI, frontend, or Google Stitch task, agents MUST load `docs/design-governance/DESIGN_DNA.md`, `docs/design-governance/APPROVAL_MANIFEST.json`, `docs/design-governance/ROUTE_SCREEN_MAP.json`, and `docs/design-governance/DESIGN_DECISIONS.md`, and run `node scripts/validate-design-authority.mjs` (`DESIGN_AUTHORITY_PASS`). Canonical authority is `DURIOS_ADAPTIVE_ENTERPRISE_ZEN_V1.0` (`assets/142879cff2994795bc0cfc4658f61aae`); legacy root `DESIGN.md` and `stitch.json` are superseded.
