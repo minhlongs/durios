@@ -1,0 +1,51 @@
+{
+  "project": "DURIOS",
+  "design_dna_version": "2.0.0",
+  "canonical_design_system": {
+    "name": "DURIOS_ADAPTIVE_ENTERPRISE_ZEN_V1.0",
+    "variant": "HYBRID_C_PLUS_B",
+    "stitch_asset_id": "assets/142879cff2994795bc0cfc4658f61aae",
+    "primary_font": "Be Vietnam Pro",
+    "secondary_font": "Plus Jakarta Sans",
+    "technical_font": "JetBrains Mono",
+    "kpi_number_font": "Be Vietnam Pro"
+  },
+  "superseded_legacy_files": [
+    "DESIGN.md",
+    "stitch.json"
+  ],
+  "approved_reference_projects": {
+    "exporter_os_and_phc_mobile": {
+      "stitch_project_id": "12950757259772741922",
+      "approval_status": "APPROVED_INTERNAL_REFERENCE",
+      "mutable": false
+    },
+    "founder_os": {
+      "stitch_project_id": "6865437307892391182",
+      "approval_status": "INTERNAL_CONCEPT_ONLY",
+      "mutable": false
+    },
+    "marketing_and_ds06_workspace": {
+      "stitch_project_id": "2484036785543769407",
+      "approval_status": "FOUNDER_APPROVED_M01_M12_IMMUTABLE_DS06_PENDING",
+      "mutable": true
+    }
+  },
+  "verified_local_artifacts": [
+    {
+      "id": "DS03_GOVERNANCE_ADDENDUM",
+      "path": "docs/design-governance/DESIGN_DNA.md",
+      "approval_status": "GOVERNANCE_PROPOSAL_PENDING_MERGE"
+    },
+    {
+      "id": "ROUTE_SCREEN_MAP",
+      "path": "docs/design-governance/ROUTE_SCREEN_MAP.json",
+      "approval_status": "GOVERNANCE_PROPOSAL_PENDING_MERGE"
+    }
+  ],
+  "external_reference_checksums": {
+    "E01_REFERENCE_PNG_SHA256": "ef5d626d4a214ea4b8b8619b5354b73b3870ebd00cc4ea5498090e1b1e1c876c",
+    "DS03_DESIGN_GOVERNANCE_ADDENDUM_SHA256": "9ceccbfdf4a84c889858531b18a321947855055342ddd346046901d0a8250f3c",
+    "DS03_EVIDENCE_MANIFEST_SHA256": "e6099e68e579d099dcb1adfca67f37f1521038bbd354c3863be107403c9ac3be"
+  }
+}
